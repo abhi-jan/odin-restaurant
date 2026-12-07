@@ -1,0 +1,21 @@
+body {
+  background-color: #f5f0e6;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  align-items: center;
+  background-color: #344333;
+  display: flex;
+  gap: 20px;
+  height: 10vh;
+  justify-content: center;
+  width: 100%;
+}
+
+#monster {
+  border: 2px solid #000;
+  height: 230px;
+  width: 120px;
+}

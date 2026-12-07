@@ -1,0 +1,17 @@
+body {
+  background-color: #f5f0e6;
+}
+
+ol {
+  background-color: #f5f0e6;
+  border: 2px solid #344333;
+  border-radius: 8px;
+  margin: 40px auto;
+  max-width: 700px;
+  padding: 80px;
+}
+
+ol li {
+  border-bottom: 1px solid #d5d5d5;
+  padding: 12px 0;
+}
